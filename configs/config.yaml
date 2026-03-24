@@ -98,7 +98,7 @@ USE_MULTI_GPUS:
     # e.g. [4, 5, 7] means use gpu 5,6 and 8 for training/evaluation
     GPU_IDS: 3
 
-GPU_ID: 1
+GPU_ID: 0
 
 RESULT_DIR: "/outputs"
 
